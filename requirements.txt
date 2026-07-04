@@ -1,0 +1,11 @@
+# Archive Hunter v2.0 — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Terminal UI (pretty tables, colors, spinners)
+rich>=13.0.0
+
+# ASCII banner
+pyfiglet>=0.8.post1
+
+# Config file parsing
+pyyaml>=6.0

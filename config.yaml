@@ -1,0 +1,38 @@
+# ─────────────────────────────────────────────────────────────
+#  Archive Hunter v2.1 — Config File
+#  Created by: Hamna Sarfraz
+#  Any value here can be overridden per-run via CLI flags (e.g. --no-remove-noise)
+# ─────────────────────────────────────────────────────────────
+
+# Sources to use (comment out any to disable)
+sources:
+  - wayback
+  - gau
+  - commoncrawl
+
+# Remove noise URLs (.png, .jpg, .gif, .svg, .ico, .woff, etc.)
+remove_noise: false
+
+# Deduplicate by parameter pattern (?id=1 and ?id=2 = same)
+dedup_params: false
+
+# Skip httpx live probing
+no_probe: false
+
+# Verbose output
+verbose: false
+
+# Strip URLs that don't belong to the target domain or its subdomains
+# Set to false to keep all collected URLs regardless of origin
+scope_filter: true
+
+# HTTP timeout in seconds for CommonCrawl requests
+timeout: 30
+
+# httpx rate limit (requests per second). null = no limit
+# Example: 50  →  httpx -rate-limit 50
+rate_limit: null
+
+# httpx concurrency (parallel threads). Default: 50
+# Example: 100  →  httpx -c 100
+concurrency: 50
